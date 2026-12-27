@@ -47,4 +47,4 @@ Tasks are taken in the order they were added. Each one is given the next free sl
 
 ## Team
 
-Aasia, Ameenah and Alishba. The Tkinter interface was built with AI assistance.
+Aasia, Ameenah and Alishba. 
